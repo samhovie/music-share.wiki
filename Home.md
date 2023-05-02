@@ -7,6 +7,9 @@ _Song CRUD (full)_
 2. Delete a track
 3. Update a track
 4. View tracks
+6. Logged in users can post songs
+7. Logged in users can edit and delete their own songs
+8. All users can view certain playlists and tracks
 
 _User CRUD (full)_
 1. User Login
@@ -14,3 +17,7 @@ _User CRUD (full)_
 3. Delete User
 4. View Account
 5. Update Account
+6. Logged in redirects to profile page
+7. Logged out redirects to home
+8. Demo User to try out the website
+9. User can't use some features without logging in
