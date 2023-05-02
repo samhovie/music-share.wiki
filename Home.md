@@ -11,6 +11,12 @@ _Song CRUD (full)_
 7. Logged in users can edit and delete their own songs
 8. All users can view certain playlists and tracks
 
+_Playlist CRUD (full):_
+1. Create playlist
+2. Add and delete songs on the playlist
+3. Delete entire playlist
+4. See most recently created playlists
+
 _User CRUD (full)_
 1. User Login
 2. User Signup
