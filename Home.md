@@ -10,12 +10,17 @@ _Song CRUD (full)_
 6. Logged in users can post songs
 7. Logged in users can edit and delete their own songs
 8. All users can view certain playlists and tracks
+9. Users can listen to songs on continuous playback
 
 _Playlist CRUD (full):_
 1. Create playlist
 2. Add and delete songs on the playlist
 3. Delete entire playlist
-4. See most recently created playlists
+4. Users can view most recently created playlists
+
+__Likes CRUD (full):_
+1. Logged in users can like playlists and songs
+2. Logged in users can unlike playlists and songs
 
 _User CRUD (full)_
 1. User Login
