@@ -32,3 +32,5 @@ _User CRUD (full)_
 7. Logged out redirects to home
 8. Demo User to try out the website
 9. User can't use some features without logging in
+
+![SoundCloudSchema](https://user-images.githubusercontent.com/111308700/236066101-29c0e04a-d529-45d1-8e3e-5545c4c93df1.png)
