@@ -75,20 +75,14 @@ Only while logged in as the creator of the playlist, I want to be able to edit t
 Only while logged in as the creator of a playlist, I should be able to delete the playlist off of the app
 After delete, should send me to my playlists page
 
-Albums
-
-Only as a logged in user, I am able to create a new album.
-After creation, should send me to the album’s details page	
-Logged in or not, I want to be able to view the most recently posted albums
-Logged in or not, I want to be able to view a specific album, its likes, details, and its songs.
-Logged in or not, I should be able to play songs in the album
-
-Only while logged in as the creator of the album, I want to be able to edit the album’s details	
-Only while logged in as the artist of an album, I should be able to delete the album off of the app
-After delete, should send me to my albums page
 
 Comments
-Only as a logged in user, I should be able to leave comments on songs, playlists, and albums
-Logged in or not, I should be able to view a song’s comments
+Only as a logged in user, I should be able to leave comments on songs and playlists
 I should be able to edit comments I have written.
 I should be able to delete comments I have written.
+
+Likes
+Only as a logged in user, I should be able to leave likes on songs and playlists I have not liked 
+Logged in or not, I should be able to view a song's or playlist's likes
+I should be able to remove a like from a song or playlist I have liked
+
