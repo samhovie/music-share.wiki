@@ -33,7 +33,7 @@ _User CRUD (full)_
 8. Demo User to try out the website
 9. User can't use some features without logging in
 
-![updatedSoundCloudSchema](https://user-images.githubusercontent.com/111308700/236345128-957ffd9f-d477-45bc-afb8-a9d54d3e38bf.png)
+![updatedSCSchema](https://user-images.githubusercontent.com/111308700/236345347-a9eba2ec-9353-4a9f-be57-98990cac5da8.png)
 
 Users
 -Sign up
@@ -92,8 +92,3 @@ Only as a logged in user, I should be able to leave comments on songs, playlists
 Logged in or not, I should be able to view a song’s comments
 I should be able to edit comments I have written.
 I should be able to delete comments I have written.
-
-
-
-
-
