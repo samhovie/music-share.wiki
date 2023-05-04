@@ -33,7 +33,7 @@ _User CRUD (full)_
 8. Demo User to try out the website
 9. User can't use some features without logging in
 
-![SoundCloudDatabaseSchema](https://user-images.githubusercontent.com/111308700/236076298-3571e661-1276-4a56-8124-d762301da463.png)
+![updatedSoundCloudSchema](https://user-images.githubusercontent.com/111308700/236345128-957ffd9f-d477-45bc-afb8-a9d54d3e38bf.png)
 
 Users
 -Sign up
