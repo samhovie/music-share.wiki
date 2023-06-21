@@ -1,1 +1,1 @@
- 
+ [Database Schema](https://github.com/samhovie/music-share/wiki/Database-Schema) - [MVP Features](https://github.com/samhovie/music-share/wiki/MVP-Feature-List) - [User Stories](https://github.com/samhovie/music-share/wiki/User-Stories)
